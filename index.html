@@ -1648,7 +1648,7 @@ function renderSubs(){
   if (state.tier === 'fav'){ el.subs.classList.remove('on'); el.subs.innerHTML = ''; return; }
   if (state.tier === 'deal'){
     el.subs.classList.add('on');
-    const chips = (t.subs || []).filter(([id]) => id === 'all' || id === 'live' || dealSubCount(id) > 0);
+    const chips = (t.subs || []).filter(([id]) => id === 'all' || dealSubCount(id) > 0);
     el.subs.innerHTML = chipRow(null, chips.map(([id, label]) =>
       [id, label, dealSubCount(id), state.sub === id]), 'sub');
     return;
