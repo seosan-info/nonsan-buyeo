@@ -318,8 +318,8 @@ html.docked .toolbar{top:var(--dock-h,46px)}
 .brnear .distb{margin-left:0}
 .brlist{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:5px}
 .brlist li{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:12.2px;line-height:1.45;color:var(--ink2)}
-.brlist .bn{font-weight:650;letter-spacing:-.02em;word-break:keep-all}
-.brlist .bh{flex:0 0 auto;font-size:11.2px;color:var(--muted2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.brlist .bn{font-weight:650;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
+.brlist .bh{flex:0 1 auto;min-width:0;font-size:11.2px;color:var(--muted2);font-variant-numeric:tabular-nums;white-space:normal;overflow-wrap:anywhere}
 .brlist li[hidden]{display:none}
 /* 지점별 지도 링크 — 384px에서도 줄바꿈만 되고 넘치지 않게 */
 .brlist li{flex-wrap:wrap;gap:3px 8px}
