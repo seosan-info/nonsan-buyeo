@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>논산·부여 버스노선표 — 시내버스·시외버스 시간표 | 논산·부여 생활정보</title>
+<meta name="description" content="논산·부여 시내버스 노선과 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/nonsan-buyeo/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="논산·부여 버스노선표 — 시내버스·시외버스 시간표 | 논산·부여 생활정보">
+<meta property="og:description" content="논산·부여 시내버스 노선과 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/nonsan-buyeo/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "논산·부여 생활정보", "item": "https://seosan-info.github.io/nonsan-buyeo/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/nonsan-buyeo/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/nonsan-buyeo/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 논산·부여 생활정보 열기</a>
+<p class="site">논산·부여 생활정보 | 병의원·약국·마트·편의·놀이터 1,016곳 · 아이 나들이 198곳</p>
+</div></header>
+<main><div class="wrap">
+<h1>논산·부여 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">논산·부여에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-09 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li></ul></nav>
+<h2>안내</h2>
+<p class="desc">seosancity의 NS_CITY 같은 단일 cityCode 상수 대신, 내 위치 좌표가 논산시/부여군 중 어디인지로 cityCode를 골라 쓰면 된다(논산 34060 · 부여 34330). 두 지자체 모두 TAGO 도착정보·정류장 조회가 정상 응답한다.</p>
+<h2>nonsan 시내버스 노선</h2>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>구분</th><th>기점</th><th>종점</th><th>첫차</th><th>막차</th></tr></thead><tbody>
+<tr><td class="cell">101</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:05</td><td class="cell">21:50</td></tr>
+<tr><td class="cell">102</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:10</td><td class="cell">16:40</td></tr>
+<tr><td class="cell">102-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">심암리</td><td class="cell">20:30</td><td class="cell">20:30</td></tr>
+<tr><td class="cell">104</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:55</td><td class="cell">18:05</td></tr>
+<tr><td class="cell">201</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:00</td><td class="cell">22:00</td></tr>
+<tr><td class="cell">202</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:12</td><td class="cell">12:00</td></tr>
+<tr><td class="cell">203</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:48</td><td class="cell">16:36</td></tr>
+<tr><td class="cell">204</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:05</td><td class="cell">19:12</td></tr>
+<tr><td class="cell">205</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:50</td><td class="cell">18:12</td></tr>
+<tr><td class="cell">205-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">죽본1리.대밑</td><td class="cell">06:45</td><td class="cell">06:45</td></tr>
+<tr><td class="cell">209</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:55</td><td class="cell">18:48</td></tr>
+<tr><td class="cell">211</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">11:24</td><td class="cell">17:36</td></tr>
+<tr><td class="cell">212</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:10</td><td class="cell">18:24</td></tr>
+<tr><td class="cell">213</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">19:36</td><td class="cell">19:36</td></tr>
+<tr><td class="cell">214</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:35</td><td class="cell">19:40</td></tr>
+<tr><td class="cell">215-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:20</td><td class="cell">10:12</td></tr>
+<tr><td class="cell">215</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">13:36</td><td class="cell">17:48</td></tr>
+<tr><td class="cell">216</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:30</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">220</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:12</td><td class="cell">20:12</td></tr>
+<tr><td class="cell">221</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">15:12</td><td class="cell">17:12</td></tr>
+<tr><td class="cell">222</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">13:00</td><td class="cell">19:00</td></tr>
+<tr><td class="cell">217</td><td class="cell">일반버스</td><td class="cell">강경 터미널</td><td class="cell">강경 터미널</td><td class="cell">08:55</td><td class="cell">20:55</td></tr>
+<tr><td class="cell">218</td><td class="cell">일반버스</td><td class="cell">강경 터미널</td><td class="cell">강경 터미널</td><td class="cell">09:55</td><td class="cell">14:55</td></tr>
+<tr><td class="cell">219</td><td class="cell">일반버스</td><td class="cell">강경 터미널</td><td class="cell">강경 터미널</td><td class="cell">06:50</td><td class="cell">17:55</td></tr>
+<tr><td class="cell">301</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:15</td><td class="cell">19:35</td></tr>
+<tr><td class="cell">302</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:25</td><td class="cell">19:25</td></tr>
+<tr><td class="cell">303</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신도안아파트</td><td class="cell">07:40</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">303-2</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신도안아파트</td><td class="cell">06:20</td><td class="cell">06:20</td></tr>
+<tr><td class="cell">304</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:20</td><td class="cell">18:20</td></tr>
+<tr><td class="cell">304-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:00</td><td class="cell">13:40</td></tr>
+<tr><td class="cell">305</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:25</td><td class="cell">14:25</td></tr>
+<tr><td class="cell">307</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:50</td><td class="cell">18:40</td></tr>
+<tr><td class="cell">308</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:40</td><td class="cell">18:00</td></tr>
+<tr><td class="cell">310</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:40</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">311</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">송산리</td><td class="cell">19:30</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">311-1</td><td class="cell">일반버스</td><td class="cell">송산리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:00</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">312</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:35</td><td class="cell">06:35</td></tr>
+<tr><td class="cell">313</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:40</td><td class="cell">06:40</td></tr>
+<tr><td class="cell">315</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:50</td><td class="cell">16:00</td></tr>
+<tr><td class="cell">316</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:10</td><td class="cell">17:50</td></tr>
+<tr><td class="cell">317-1</td><td class="cell">일반버스</td><td class="cell">신기리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">318-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신기리</td><td class="cell">06:00</td><td class="cell">06:00</td></tr>
+<tr><td class="cell">318</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신기리</td><td class="cell">14:40</td><td class="cell">14:40</td></tr>
+<tr><td class="cell">320</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:00</td><td class="cell">18:40</td></tr>
+<tr><td class="cell">321</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:45</td><td class="cell">12:40</td></tr>
+<tr><td class="cell">323</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:25</td><td class="cell">19:50</td></tr>
+<tr><td class="cell">401</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:25</td><td class="cell">21:30</td></tr>
+<tr><td class="cell">402</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:00</td><td class="cell">17:45</td></tr>
+<tr><td class="cell">403</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:50</td><td class="cell">18:30</td></tr>
+<tr><td class="cell">403-1</td><td class="cell">일반버스</td><td class="cell">산노리종점</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:35</td><td class="cell">09:35</td></tr>
+<tr><td class="cell">404</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:30</td><td class="cell">17:40</td></tr>
+<tr><td class="cell">404-1</td><td class="cell">일반버스</td><td class="cell">병암2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">405</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:25</td><td class="cell">18:55</td></tr>
+<tr><td class="cell">405-1</td><td class="cell">일반버스</td><td class="cell">임화2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:35</td><td class="cell">12:20</td></tr>
+<tr><td class="cell">406</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:30</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">407</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">19:15</td><td class="cell">19:15</td></tr>
+<tr><td class="cell">408</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">11:30</td><td class="cell">20:35</td></tr>
+<tr><td class="cell">409</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:45</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">410</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:20</td><td class="cell">17:55</td></tr>
+<tr><td class="cell">413</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">육곡사거리</td><td class="cell">12:40</td><td class="cell">16:05</td></tr>
+<tr><td class="cell">414</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:10</td><td class="cell">20:10</td></tr>
+<tr><td class="cell">415</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">삼전2리</td><td class="cell">08:00</td><td class="cell">18:10</td></tr>
+<tr><td class="cell">415-1</td><td class="cell">일반버스</td><td class="cell">삼전2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:00</td><td class="cell">12:25</td></tr>
+<tr><td class="cell">418</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:10</td><td class="cell">06:10</td></tr>
+<tr><td class="cell">419</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:45</td><td class="cell">10:45</td></tr>
+<tr><td class="cell">420</td><td class="cell">일반버스</td><td class="cell">중산2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:15</td><td class="cell">07:15</td></tr>
+<tr><td class="cell">421</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">병암2리</td><td class="cell">06:20</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">503</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:15</td><td class="cell">15:15</td></tr>
+<tr><td class="cell">503-1</td><td class="cell">일반버스</td><td class="cell">가곡1리.원가곡</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:55</td><td class="cell">07:55</td></tr>
+<tr><td class="cell">504</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:05</td><td class="cell">17:00</td></tr>
+<tr><td class="cell">505</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:25</td><td class="cell">18:30</td></tr>
+<tr><td class="cell">505-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신원사</td><td class="cell">21:00</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">506</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">15:25</td><td class="cell">18:20</td></tr>
+<tr><td class="cell">507</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:30</td><td class="cell">08:30</td></tr>
+<tr><td class="cell">508</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:15</td><td class="cell">20:15</td></tr>
+<tr><td class="cell">509</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:25</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">510</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">09:35</td><td class="cell">09:35</td></tr>
+<tr><td class="cell">511</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">16:10</td><td class="cell">16:10</td></tr>
+<tr><td class="cell">512</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:20</td><td class="cell">06:20</td></tr>
+<tr><td class="cell">513</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:55</td><td class="cell">10:00</td></tr>
+<tr><td class="cell">514</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:05</td><td class="cell">20:35</td></tr>
+<tr><td class="cell">515</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">화곡리.지장정사</td><td class="cell">06:25</td><td class="cell">06:25</td></tr>
+<tr><td class="cell">517</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">화곡리.지장정사</td><td class="cell">12:45</td><td class="cell">14:35</td></tr>
+<tr><td class="cell">601</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:25</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">604</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">13:40</td><td class="cell">19:00</td></tr>
+<tr><td class="cell">605</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:40</td><td class="cell">20:30</td></tr>
+<tr><td class="cell">606</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:20</td><td class="cell">19:20</td></tr>
+<tr><td class="cell">607</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:00</td><td class="cell">08:00</td></tr>
+<tr><td class="cell">701</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:15</td><td class="cell">20:20</td></tr>
+<tr><td class="cell">702</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:50</td><td class="cell">18:10</td></tr>
+<tr><td class="cell">709</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">14:50</td><td class="cell">17:40</td></tr>
+<tr><td class="cell">706</td><td class="cell">일반버스</td><td class="cell">강경 터미널</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:20</td><td class="cell">07:20</td></tr>
+<tr><td class="cell">707</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:15</td><td class="cell">21:15</td></tr>
+<tr><td class="cell">708-1</td><td class="cell">일반버스</td><td class="cell">삼호리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:30</td><td class="cell">17:30</td></tr>
+<tr><td class="cell">708</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">삼호리</td><td class="cell">07:00</td><td class="cell">17:00</td></tr>
+<tr><td class="cell">710</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:20</td><td class="cell">12:10</td></tr>
+<tr><td class="cell">801-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:55</td><td class="cell">20:45</td></tr>
+<tr><td class="cell">801</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:15</td><td class="cell">17:35</td></tr>
+<tr><td class="cell">802-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:05</td><td class="cell">20:30</td></tr>
+<tr><td class="cell">802</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:05</td><td class="cell">17:45</td></tr>
+<tr><td class="cell">802-2</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">21:00</td><td class="cell">21:30</td></tr>
+<tr><td class="cell">803</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:45</td><td class="cell">12:25</td></tr>
+<tr><td class="cell">804</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:25</td><td class="cell">07:25</td></tr>
+<tr><td class="cell">805</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:15</td><td class="cell">14:35</td></tr>
+<tr><td class="cell">806</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:50</td><td class="cell">07:50</td></tr>
+<tr><td class="cell">807</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">16:35</td><td class="cell">16:35</td></tr>
+<tr><td class="cell">808</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:00</td><td class="cell">08:00</td></tr>
+<tr><td class="cell">501</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:20</td><td class="cell">18:00</td></tr>
+<tr><td class="cell">801-2</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">21:15</td><td class="cell">21:45</td></tr>
+<tr><td class="cell">408-2</td><td class="cell">일반버스</td><td class="cell">삼전2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">408-1</td><td class="cell">일반버스</td><td class="cell">삼전2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:40</td><td class="cell">10:40</td></tr>
+<tr><td class="cell">222-1</td><td class="cell">일반버스</td><td class="cell">봉동4리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">14:15</td><td class="cell">16:17</td></tr>
+<tr><td class="cell">404-2</td><td class="cell">일반버스</td><td class="cell">병암2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:35</td><td class="cell">08:35</td></tr>
+<tr><td class="cell">104-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">심암리</td><td class="cell">20:00</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">302-1</td><td class="cell">일반버스</td><td class="cell">신기리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:25</td><td class="cell">20:25</td></tr>
+<tr><td class="cell">305-1</td><td class="cell">일반버스</td><td class="cell">벌곡</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">306</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:20</td><td class="cell">20:20</td></tr>
+<tr><td class="cell">317</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">신기리</td><td class="cell">11:35</td><td class="cell">11:35</td></tr>
+<tr><td class="cell">404-3</td><td class="cell">일반버스</td><td class="cell">병암2리</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">13:10</td><td class="cell">13:10</td></tr>
+<tr><td class="cell">406-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">중산2리</td><td class="cell">09:10</td><td class="cell">16:55</td></tr>
+<tr><td class="cell">408-3</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:35</td><td class="cell">06:35</td></tr>
+<tr><td class="cell">507-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">14:15</td><td class="cell">14:15</td></tr>
+<tr><td class="cell">512-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">11:25</td><td class="cell">11:25</td></tr>
+<tr><td class="cell">809</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">15:10</td><td class="cell">22:00</td></tr>
+<tr><td class="cell">501-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">14:00</td><td class="cell">19:50</td></tr>
+<tr><td class="cell">413-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">14:20</td><td class="cell">14:20</td></tr>
+<tr><td class="cell">404-4</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">19:55</td><td class="cell">19:55</td></tr>
+<tr><td class="cell">419-1</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">13:45</td><td class="cell">13:45</td></tr>
+<tr><td class="cell">303-1</td><td class="cell">일반버스</td><td class="cell">신도안아파트</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">07:15</td><td class="cell">20:10</td></tr>
+<tr><td class="cell">303-3</td><td class="cell">일반버스</td><td class="cell">신도안아파트</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">21:50</td><td class="cell">21:50</td></tr>
+<tr><td class="cell">314</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">21:30</td><td class="cell">21:30</td></tr>
+<tr><td class="cell">422</td><td class="cell">일반버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">20:10</td><td class="cell">20:10</td></tr>
+</tbody></table></div>
+<h2>buyeo 시내버스 노선</h2>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>구분</th><th>기점</th><th>종점</th><th>첫차</th><th>막차</th></tr></thead><tbody>
+<tr><td class="cell">701</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">06:20</td><td class="cell">20:20</td></tr>
+<tr><td class="cell">701</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">수정상가</td><td class="cell">07:10</td><td class="cell">13:10</td></tr>
+<tr><td class="cell">713</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">10:00</td><td class="cell">10:00</td></tr>
+<tr><td class="cell">702</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">08:30</td><td class="cell">08:30</td></tr>
+<tr><td class="cell">702</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">부여여객</td><td class="cell">11:40</td><td class="cell">15:00</td></tr>
+<tr><td class="cell">714</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">왕궁마을아파트</td><td class="cell">06:40</td><td class="cell">06:40</td></tr>
+<tr><td class="cell">507-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">가척리입구</td><td class="cell">수정상가</td><td class="cell">06:55</td><td class="cell">06:55</td></tr>
+<tr><td class="cell">508</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">13:00</td><td class="cell">18:00</td></tr>
+<tr><td class="cell">500</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">09:50</td><td class="cell">18:05</td></tr>
+<tr><td class="cell">501</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">07:25</td><td class="cell">13:30</td></tr>
+<tr><td class="cell">301</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">06:15</td><td class="cell">20:03</td></tr>
+<tr><td class="cell">301</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">08:00</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">307</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">12:30</td><td class="cell">12:30</td></tr>
+<tr><td class="cell">308</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">11:45</td><td class="cell">11:45</td></tr>
+<tr><td class="cell">303</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">08:30</td><td class="cell">12:00</td></tr>
+<tr><td class="cell">303</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">08:45</td><td class="cell">18:25</td></tr>
+<tr><td class="cell">303-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">06:45</td><td class="cell">15:20</td></tr>
+<tr><td class="cell">302</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">07:30</td><td class="cell">17:10</td></tr>
+<tr><td class="cell">302</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">09:40</td><td class="cell">16:40</td></tr>
+<tr><td class="cell">336</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">10:13</td><td class="cell">15:30</td></tr>
+<tr><td class="cell">337</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">06:25</td><td class="cell">06:25</td></tr>
+<tr><td class="cell">337</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">07:40</td><td class="cell">07:40</td></tr>
+<tr><td class="cell">331</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">17:27</td><td class="cell">17:27</td></tr>
+<tr><td class="cell">334</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">334</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">08:35</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">339</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">강경대흥시장</td><td class="cell">12:55</td><td class="cell">12:55</td></tr>
+<tr><td class="cell">339</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">14:35</td><td class="cell">18:40</td></tr>
+<tr><td class="cell">332</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">18:23</td><td class="cell">18:23</td></tr>
+<tr><td class="cell">335</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">08:15</td><td class="cell">08:15</td></tr>
+<tr><td class="cell">335</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">09:20</td><td class="cell">09:20</td></tr>
+<tr><td class="cell">709</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">강경 터미널</td><td class="cell">07:15</td><td class="cell">18:15</td></tr>
+<tr><td class="cell">709</td><td class="cell">농어촌(일반)버스</td><td class="cell">강경 터미널</td><td class="cell">부여여객</td><td class="cell">10:45</td><td class="cell">19:05</td></tr>
+<tr><td class="cell">709</td><td class="cell">농어촌(일반)버스</td><td class="cell">강경 터미널</td><td class="cell">수정상가</td><td class="cell">07:58</td><td class="cell">15:05</td></tr>
+<tr><td class="cell">306</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">대흥시장</td><td class="cell">08:05</td><td class="cell">09:10</td></tr>
+<tr><td class="cell">306-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">대흥시장</td><td class="cell">16:40</td><td class="cell">16:40</td></tr>
+<tr><td class="cell">328-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">09:20</td><td class="cell">09:20</td></tr>
+<tr><td class="cell">328</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">11:15</td><td class="cell">19:15</td></tr>
+<tr><td class="cell">330</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">13:55</td><td class="cell">13:55</td></tr>
+<tr><td class="cell">300</td><td class="cell">농어촌(일반)버스</td><td class="cell">임천</td><td class="cell">부여여객</td><td class="cell">06:40</td><td class="cell">14:30</td></tr>
+<tr><td class="cell">315</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">입포하나로마트</td><td class="cell">16:50</td><td class="cell">16:50</td></tr>
+<tr><td class="cell">314</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">한산공용터미널</td><td class="cell">08:50</td><td class="cell">14:45</td></tr>
+<tr><td class="cell">314</td><td class="cell">농어촌(일반)버스</td><td class="cell">한산공용터미널</td><td class="cell">부여여객</td><td class="cell">10:20</td><td class="cell">16:05</td></tr>
+<tr><td class="cell">311</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">임천</td><td class="cell">12:50</td><td class="cell">12:50</td></tr>
+<tr><td class="cell">310-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">송정1리</td><td class="cell">13:40</td><td class="cell">13:40</td></tr>
+<tr><td class="cell">310-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">송정1리</td><td class="cell">부여여객</td><td class="cell">15:00</td><td class="cell">15:00</td></tr>
+<tr><td class="cell">313</td><td class="cell">농어촌(일반)버스</td><td class="cell">왕궁마을아파트</td><td class="cell">벽용1리</td><td class="cell">07:43</td><td class="cell">07:43</td></tr>
+<tr><td class="cell">200</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">정산터미널</td><td class="cell">06:30</td><td class="cell">18:20</td></tr>
+<tr><td class="cell">201</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">정산터미널</td><td class="cell">09:10</td><td class="cell">09:10</td></tr>
+<tr><td class="cell">200</td><td class="cell">농어촌(일반)버스</td><td class="cell">정산터미널</td><td class="cell">부여여객</td><td class="cell">06:55</td><td class="cell">19:25</td></tr>
+<tr><td class="cell">201</td><td class="cell">농어촌(일반)버스</td><td class="cell">정산터미널</td><td class="cell">부여여객</td><td class="cell">13:50</td><td class="cell">13:50</td></tr>
+<tr><td class="cell">204</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">정산터미널</td><td class="cell">07:25</td><td class="cell">07:25</td></tr>
+<tr><td class="cell">204</td><td class="cell">농어촌(일반)버스</td><td class="cell">정산터미널</td><td class="cell">서독안경원</td><td class="cell">07:30</td><td class="cell">07:30</td></tr>
+<tr><td class="cell">205</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">12:50</td><td class="cell">14:57</td></tr>
+<tr><td class="cell">205-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">16:52</td><td class="cell">16:52</td></tr>
+<tr><td class="cell">205-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">09:30</td><td class="cell">09:30</td></tr>
+<tr><td class="cell">231</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">17:20</td><td class="cell">17:20</td></tr>
+<tr><td class="cell">231-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">14:05</td><td class="cell">14:05</td></tr>
+<tr><td class="cell">230</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">06:25</td><td class="cell">11:32</td></tr>
+<tr><td class="cell">220-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">10:40</td><td class="cell">10:40</td></tr>
+<tr><td class="cell">220</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">06:35</td><td class="cell">06:35</td></tr>
+<tr><td class="cell">211-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">용두</td><td class="cell">서독안경원</td><td class="cell">16:05</td><td class="cell">18:30</td></tr>
+<tr><td class="cell">212</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">용두</td><td class="cell">06:20</td><td class="cell">06:20</td></tr>
+<tr><td class="cell">211</td><td class="cell">농어촌(일반)버스</td><td class="cell">용두</td><td class="cell">부여여객</td><td class="cell">13:05</td><td class="cell">16:05</td></tr>
+<tr><td class="cell">211</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">용두</td><td class="cell">15:10</td><td class="cell">17:38</td></tr>
+<tr><td class="cell">212</td><td class="cell">농어촌(일반)버스</td><td class="cell">용두</td><td class="cell">부여여객</td><td class="cell">07:10</td><td class="cell">07:10</td></tr>
+<tr><td class="cell">209</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">13:25</td><td class="cell">16:10</td></tr>
+<tr><td class="cell">209-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">09:58</td><td class="cell">09:58</td></tr>
+<tr><td class="cell">209-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">왕궁마을아파트</td><td class="cell">부여여객</td><td class="cell">07:27</td><td class="cell">07:27</td></tr>
+<tr><td class="cell">221-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">각대리</td><td class="cell">08:28</td><td class="cell">18:05</td></tr>
+<tr><td class="cell">221-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">각대리</td><td class="cell">부여여객</td><td class="cell">09:10</td><td class="cell">14:35</td></tr>
+<tr><td class="cell">221-4</td><td class="cell">농어촌(일반)버스</td><td class="cell">각대리</td><td class="cell">서독안경원</td><td class="cell">18:45</td><td class="cell">18:45</td></tr>
+<tr><td class="cell">221-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">각대리</td><td class="cell">06:42</td><td class="cell">15:40</td></tr>
+<tr><td class="cell">221-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">각대리</td><td class="cell">부여여객</td><td class="cell">12:35</td><td class="cell">16:20</td></tr>
+<tr><td class="cell">221-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">각대리</td><td class="cell">서독안경원</td><td class="cell">07:25</td><td class="cell">07:25</td></tr>
+<tr><td class="cell">222</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">현암1리</td><td class="cell">06:25</td><td class="cell">06:25</td></tr>
+<tr><td class="cell">222</td><td class="cell">농어촌(일반)버스</td><td class="cell">현암1리</td><td class="cell">서독안경원</td><td class="cell">07:00</td><td class="cell">07:00</td></tr>
+<tr><td class="cell">602</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">09:30</td><td class="cell">14:05</td></tr>
+<tr><td class="cell">602</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">왕궁마을아파트</td><td class="cell">18:10</td><td class="cell">18:10</td></tr>
+<tr><td class="cell">601</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">서독안경원</td><td class="cell">07:30</td><td class="cell">07:30</td></tr>
+<tr><td class="cell">603</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">용정3리.독정이</td><td class="cell">07:30</td><td class="cell">14:30</td></tr>
+<tr><td class="cell">604</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">06:55</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">800-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">왕궁마을아파트</td><td class="cell">부여여객</td><td class="cell">18:32</td><td class="cell">18:32</td></tr>
+<tr><td class="cell">800</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">13:08</td><td class="cell">15:12</td></tr>
+<tr><td class="cell">851-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">10:57</td><td class="cell">10:57</td></tr>
+<tr><td class="cell">850</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">17:24</td><td class="cell">17:24</td></tr>
+<tr><td class="cell">850-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">왕궁마을아파트</td><td class="cell">19:00</td><td class="cell">19:00</td></tr>
+<tr><td class="cell">850-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">12:15</td><td class="cell">15:37</td></tr>
+<tr><td class="cell">403</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">10:42</td><td class="cell">19:20</td></tr>
+<tr><td class="cell">403-7</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">404-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">18:35</td><td class="cell">18:35</td></tr>
+<tr><td class="cell">404</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">14:35</td><td class="cell">14:35</td></tr>
+<tr><td class="cell">405</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">11:27</td><td class="cell">11:27</td></tr>
+<tr><td class="cell">405-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">06:27</td><td class="cell">06:27</td></tr>
+<tr><td class="cell">406</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">17:48</td><td class="cell">17:48</td></tr>
+<tr><td class="cell">406-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">08:22</td><td class="cell">08:22</td></tr>
+<tr><td class="cell">406-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">20:20</td><td class="cell">20:20</td></tr>
+<tr><td class="cell">506</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">21:00</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">100</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">16:45</td><td class="cell">21:15</td></tr>
+<tr><td class="cell">101</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">상기1리</td><td class="cell">10:00</td><td class="cell">19:45</td></tr>
+<tr><td class="cell">101</td><td class="cell">농어촌(일반)버스</td><td class="cell">상기1리</td><td class="cell">부여여객</td><td class="cell">06:55</td><td class="cell">20:40</td></tr>
+<tr><td class="cell">101-4</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">11:45</td><td class="cell">11:45</td></tr>
+<tr><td class="cell">104</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">06:32</td><td class="cell">12:45</td></tr>
+<tr><td class="cell">101-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">상기1리</td><td class="cell">07:38</td><td class="cell">07:38</td></tr>
+<tr><td class="cell">101-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">상기1리</td><td class="cell">부여여객</td><td class="cell">09:15</td><td class="cell">09:15</td></tr>
+<tr><td class="cell">106</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">15:45</td><td class="cell">15:45</td></tr>
+<tr><td class="cell">106-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">12:25</td><td class="cell">12:25</td></tr>
+<tr><td class="cell">106</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">11:00</td><td class="cell">18:50</td></tr>
+<tr><td class="cell">106-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">07:35</td><td class="cell">07:35</td></tr>
+<tr><td class="cell">110</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">10:10</td><td class="cell">14:15</td></tr>
+<tr><td class="cell">110-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">18:38</td><td class="cell">18:38</td></tr>
+<tr><td class="cell">110-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">16:27</td><td class="cell">16:27</td></tr>
+<tr><td class="cell">112-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">15:00</td><td class="cell">15:00</td></tr>
+<tr><td class="cell">112-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">10:58</td><td class="cell">10:58</td></tr>
+<tr><td class="cell">120-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">06:55</td><td class="cell">06:55</td></tr>
+<tr><td class="cell">123</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산종점</td><td class="cell">부여여객</td><td class="cell">12:15</td><td class="cell">16:15</td></tr>
+<tr><td class="cell">122</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산종점</td><td class="cell">부여여객</td><td class="cell">08:45</td><td class="cell">17:05</td></tr>
+<tr><td class="cell">121(마전.숙동)</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산종점</td><td class="cell">부여여객</td><td class="cell">07:05</td><td class="cell">07:05</td></tr>
+<tr><td class="cell">125</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">화성3리</td><td class="cell">07:20</td><td class="cell">07:20</td></tr>
+<tr><td class="cell">125-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">화성3리</td><td class="cell">13:40</td><td class="cell">16:55</td></tr>
+<tr><td class="cell">125</td><td class="cell">농어촌(일반)버스</td><td class="cell">화성3리</td><td class="cell">부여여객</td><td class="cell">15:05</td><td class="cell">15:05</td></tr>
+<tr><td class="cell">120</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">06:05</td><td class="cell">20:10</td></tr>
+<tr><td class="cell">120</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산종점</td><td class="cell">부여여객</td><td class="cell">06:40</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">127</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">08:20</td><td class="cell">08:20</td></tr>
+<tr><td class="cell">129</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산정류소</td><td class="cell">문신2리</td><td class="cell">09:30</td><td class="cell">09:30</td></tr>
+<tr><td class="cell">124</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">문신2리</td><td class="cell">16:13</td><td class="cell">16:13</td></tr>
+<tr><td class="cell">124-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">문신2리</td><td class="cell">부여여객</td><td class="cell">10:15</td><td class="cell">17:35</td></tr>
+<tr><td class="cell">124-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">15:05</td><td class="cell">15:05</td></tr>
+<tr><td class="cell">340</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">08:03</td><td class="cell">19:30</td></tr>
+<tr><td class="cell">340</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">06:55</td><td class="cell">19:00</td></tr>
+<tr><td class="cell">340-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">서독안경원</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">341</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">06:10</td><td class="cell">07:00</td></tr>
+<tr><td class="cell">342</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">10:10</td><td class="cell">10:10</td></tr>
+<tr><td class="cell">342-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">13:10</td><td class="cell">18:03</td></tr>
+<tr><td class="cell">342-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">07:50</td><td class="cell">07:50</td></tr>
+<tr><td class="cell">105</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">충화</td><td class="cell">08:00</td><td class="cell">18:50</td></tr>
+<tr><td class="cell">105-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">17:12</td><td class="cell">17:12</td></tr>
+<tr><td class="cell">105</td><td class="cell">농어촌(일반)버스</td><td class="cell">충화</td><td class="cell">부여여객</td><td class="cell">09:00</td><td class="cell">19:50</td></tr>
+<tr><td class="cell">105-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">오덕리</td><td class="cell">부여여객</td><td class="cell">07:10</td><td class="cell">07:10</td></tr>
+<tr><td class="cell">114-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대덕1리</td><td class="cell">14:40</td><td class="cell">14:40</td></tr>
+<tr><td class="cell">114</td><td class="cell">농어촌(일반)버스</td><td class="cell">대덕1리</td><td class="cell">부여여객</td><td class="cell">11:55</td><td class="cell">16:00</td></tr>
+<tr><td class="cell">114-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">대덕1리</td><td class="cell">부여여객</td><td class="cell">09:55</td><td class="cell">09:55</td></tr>
+<tr><td class="cell">103</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">외산정류소</td><td class="cell">08:20</td><td class="cell">17:35</td></tr>
+<tr><td class="cell">103</td><td class="cell">농어촌(일반)버스</td><td class="cell">외산종점</td><td class="cell">홍산정류소</td><td class="cell">07:55</td><td class="cell">18:00</td></tr>
+<tr><td class="cell">322</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">충화</td><td class="cell">06:30</td><td class="cell">06:30</td></tr>
+<tr><td class="cell">322</td><td class="cell">농어촌(일반)버스</td><td class="cell">충화</td><td class="cell">부여여객</td><td class="cell">07:30</td><td class="cell">07:30</td></tr>
+<tr><td class="cell">600</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">08:50</td><td class="cell">17:40</td></tr>
+<tr><td class="cell">600-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">19:20</td><td class="cell">19:20</td></tr>
+<tr><td class="cell">600-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">왕궁마을아파트</td><td class="cell">07:00</td><td class="cell">07:00</td></tr>
+<tr><td class="cell">100</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">06:38</td><td class="cell">21:55</td></tr>
+<tr><td class="cell">123-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">14:33</td><td class="cell">14:33</td></tr>
+<tr><td class="cell">101-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">상기1리</td><td class="cell">15:55</td><td class="cell">15:55</td></tr>
+<tr><td class="cell">125-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산종점</td><td class="cell">10:25</td><td class="cell">10:25</td></tr>
+<tr><td class="cell">105-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">오덕리</td><td class="cell">09:15</td><td class="cell">13:27</td></tr>
+<tr><td class="cell">126</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">무술.구신입구</td><td class="cell">18:15</td><td class="cell">18:15</td></tr>
+<tr><td class="cell">126</td><td class="cell">농어촌(일반)버스</td><td class="cell">무술.구신입구</td><td class="cell">부여여객</td><td class="cell">19:25</td><td class="cell">19:25</td></tr>
+<tr><td class="cell">340-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">14:55</td><td class="cell">14:55</td></tr>
+<tr><td class="cell">121</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">17:30</td><td class="cell">17:30</td></tr>
+<tr><td class="cell">112-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">07:50</td><td class="cell">07:50</td></tr>
+<tr><td class="cell">112-4</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">06:20</td><td class="cell">06:20</td></tr>
+<tr><td class="cell">112</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">17:45</td><td class="cell">19:35</td></tr>
+<tr><td class="cell">120-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">화성3리</td><td class="cell">부여여객</td><td class="cell">08:40</td><td class="cell">08:40</td></tr>
+<tr><td class="cell">124-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">문신2리</td><td class="cell">11:35</td><td class="cell">11:35</td></tr>
+<tr><td class="cell">124-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">문신2리</td><td class="cell">06:27</td><td class="cell">06:27</td></tr>
+<tr><td class="cell">124</td><td class="cell">농어촌(일반)버스</td><td class="cell">문신2리</td><td class="cell">부여여객</td><td class="cell">07:40</td><td class="cell">07:40</td></tr>
+<tr><td class="cell">127-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">12:55</td><td class="cell">12:55</td></tr>
+<tr><td class="cell">105-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">오덕리</td><td class="cell">06:10</td><td class="cell">06:10</td></tr>
+<tr><td class="cell">114</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대덕1리</td><td class="cell">08:40</td><td class="cell">10:40</td></tr>
+<tr><td class="cell">101-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">상기1리</td><td class="cell">14:00</td><td class="cell">14:00</td></tr>
+<tr><td class="cell">713</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">수정상가</td><td class="cell">17:15</td><td class="cell">17:15</td></tr>
+<tr><td class="cell">211-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">용두</td><td class="cell">08:10</td><td class="cell">08:10</td></tr>
+<tr><td class="cell">501-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">10:30</td><td class="cell">18:20</td></tr>
+<tr><td class="cell">332</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">서독안경원</td><td class="cell">17:12</td><td class="cell">17:12</td></tr>
+<tr><td class="cell">605</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">08:00</td><td class="cell">08:00</td></tr>
+<tr><td class="cell">603</td><td class="cell">농어촌(일반)버스</td><td class="cell">용정3리.독정이</td><td class="cell">수정상가</td><td class="cell">14:50</td><td class="cell">14:50</td></tr>
+<tr><td class="cell">313-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">벽용1리</td><td class="cell">부여여객</td><td class="cell">06:40</td><td class="cell">06:40</td></tr>
+<tr><td class="cell">314-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">한산공용터미널</td><td class="cell">11:38</td><td class="cell">11:38</td></tr>
+<tr><td class="cell">315</td><td class="cell">농어촌(일반)버스</td><td class="cell">입포하나로마트</td><td class="cell">부여여객</td><td class="cell">17:45</td><td class="cell">17:45</td></tr>
+<tr><td class="cell">310</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">송정1리</td><td class="cell">09:55</td><td class="cell">09:55</td></tr>
+<tr><td class="cell">310</td><td class="cell">농어촌(일반)버스</td><td class="cell">송정1리</td><td class="cell">부여여객</td><td class="cell">11:15</td><td class="cell">11:15</td></tr>
+<tr><td class="cell">312</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">입포하나로마트</td><td class="cell">19:40</td><td class="cell">19:40</td></tr>
+<tr><td class="cell">301-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">대흥시장</td><td class="cell">07:12</td><td class="cell">07:12</td></tr>
+<tr><td class="cell">305</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">대흥시장</td><td class="cell">08:20</td><td class="cell">08:20</td></tr>
+<tr><td class="cell">231-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">용정3리.독정이</td><td class="cell">부여여객</td><td class="cell">07:55</td><td class="cell">07:55</td></tr>
+<tr><td class="cell">336</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">11:30</td><td class="cell">11:30</td></tr>
+<tr><td class="cell">100-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">홍산정류소</td><td class="cell">07:10</td><td class="cell">07:10</td></tr>
+<tr><td class="cell">313</td><td class="cell">농어촌(일반)버스</td><td class="cell">벽용1리</td><td class="cell">부여여객</td><td class="cell">08:30</td><td class="cell">08:30</td></tr>
+<tr><td class="cell">330-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">원문2리</td><td class="cell">부여여객</td><td class="cell">06:35</td><td class="cell">06:35</td></tr>
+<tr><td class="cell">307</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">09:10</td><td class="cell">09:10</td></tr>
+<tr><td class="cell">311-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">초왕2리</td><td class="cell">17:48</td><td class="cell">17:48</td></tr>
+<tr><td class="cell">850-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">왕궁마을아파트</td><td class="cell">부여여객</td><td class="cell">09:00</td><td class="cell">09:00</td></tr>
+<tr><td class="cell">7</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">07:50</td><td class="cell">07:50</td></tr>
+<tr><td class="cell">311-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">초왕2리</td><td class="cell">부여여객</td><td class="cell">18:50</td><td class="cell">18:50</td></tr>
+<tr><td class="cell">310-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">송정1리</td><td class="cell">15:42</td><td class="cell">15:42</td></tr>
+<tr><td class="cell">310-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">송정1리</td><td class="cell">부여여객</td><td class="cell">17:00</td><td class="cell">17:00</td></tr>
+<tr><td class="cell">602</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">07:30</td><td class="cell">19:25</td></tr>
+<tr><td class="cell">406-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">12:10</td><td class="cell">12:10</td></tr>
+<tr><td class="cell">600</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">07:45</td><td class="cell">15:55</td></tr>
+<tr><td class="cell">800</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">07:35</td><td class="cell">07:35</td></tr>
+<tr><td class="cell">404-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">09:40</td><td class="cell">09:40</td></tr>
+<tr><td class="cell">507-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">19:07</td><td class="cell">19:07</td></tr>
+<tr><td class="cell">507-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">06:55</td><td class="cell">12:20</td></tr>
+<tr><td class="cell">506-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">301-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">대흥시장</td><td class="cell">부여여객</td><td class="cell">07:15</td><td class="cell">07:15</td></tr>
+<tr><td class="cell">315-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">입포하나로마트</td><td class="cell">18:40</td><td class="cell">18:40</td></tr>
+<tr><td class="cell">105-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">오덕리</td><td class="cell">부여여객</td><td class="cell">10:30</td><td class="cell">14:45</td></tr>
+<tr><td class="cell">602-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">수정상가</td><td class="cell">08:10</td><td class="cell">16:35</td></tr>
+<tr><td class="cell">123</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">외산정류소</td><td class="cell">08:55</td><td class="cell">08:55</td></tr>
+<tr><td class="cell">221</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">19:10</td><td class="cell">19:10</td></tr>
+<tr><td class="cell">232</td><td class="cell">농어촌(일반)버스</td><td class="cell">왕궁마을아파트</td><td class="cell">부여여객</td><td class="cell">20:00</td><td class="cell">20:00</td></tr>
+<tr><td class="cell">701</td><td class="cell">농어촌(일반)버스</td><td class="cell">논산시내버스정류장.덕성여객</td><td class="cell">부여여객</td><td class="cell">09:10</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">315-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">입포하나로마트</td><td class="cell">서독안경원</td><td class="cell">20:25</td><td class="cell">20:25</td></tr>
+<tr><td class="cell">211-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">용두</td><td class="cell">12:05</td><td class="cell">12:05</td></tr>
+<tr><td class="cell">403-4</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">13:20</td><td class="cell">13:20</td></tr>
+<tr><td class="cell">125-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">화성3리</td><td class="cell">서독안경원</td><td class="cell">18:20</td><td class="cell">18:20</td></tr>
+<tr><td class="cell">341</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍산정류소</td><td class="cell">부여여객</td><td class="cell">20:30</td><td class="cell">20:30</td></tr>
+<tr><td class="cell">212</td><td class="cell">농어촌(일반)버스</td><td class="cell">용두</td><td class="cell">부여여객</td><td class="cell">09:10</td><td class="cell">09:10</td></tr>
+<tr><td class="cell">851</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">07:35</td><td class="cell">07:35</td></tr>
+<tr><td class="cell">300</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">임천</td><td class="cell">21:00</td><td class="cell">21:00</td></tr>
+<tr><td class="cell">800-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">09:35</td><td class="cell">09:35</td></tr>
+<tr><td class="cell">403-5</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">07:10</td><td class="cell">07:10</td></tr>
+<tr><td class="cell">403-6</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">403-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">403-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">08:55</td><td class="cell">08:55</td></tr>
+<tr><td class="cell">403-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">서독안경원</td><td class="cell">15:50</td><td class="cell">15:50</td></tr>
+<tr><td class="cell">212-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">부여여객</td><td class="cell">18:55</td><td class="cell">18:55</td></tr>
+<tr><td class="cell">501-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">왕궁마을아파트</td><td class="cell">08:25</td><td class="cell">08:25</td></tr>
+<tr><td class="cell">800-3</td><td class="cell">농어촌(일반)버스</td><td class="cell">부여여객</td><td class="cell">왕궁마을아파트</td><td class="cell">00:00</td><td class="cell">00:00</td></tr>
+<tr><td class="cell">601</td><td class="cell">농어촌(일반)버스</td><td class="cell">서독안경원</td><td class="cell">부여여객</td><td class="cell">17:05</td><td class="cell">17:05</td></tr>
+</tbody></table></div>
+<h2>시내버스 운영 정보</h2>
+<div class="scrollwrap"><table>
+<thead><tr><th>지역</th><th>도시코드</th><th>노선</th><th>정류장</th><th>운영사</th></tr></thead><tbody>
+<tr><td class="cell">논산시</td><td class="cell">34060</td><td class="cell">132</td><td class="cell">1520</td><td class="cell">덕성여객(논산시내버스)</td></tr>
+<tr><td class="cell">부여군</td><td class="cell">34330</td><td class="cell">228</td><td class="cell">1317</td><td class="cell">부여여객</td></tr>
+</tbody></table></div>
+<h2>정류장 거점</h2>
+<p class="note">지역별 주요 정류장(정류소 ID) 수입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>지역</th><th>거점</th><th>정류소</th></tr></thead><tbody>
+<tr><td class="cell">nonsan</td><td class="cell">시외버스터미널</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">논산역</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">화지시장</td><td class="cell">1</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">공설시장</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">강경 터미널</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">강경역</td><td class="cell">1</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">연무대시외버스정류장</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">연산시장</td><td class="cell">2</td></tr>
+<tr><td class="cell">nonsan</td><td class="cell">강경대흥시장</td><td class="cell">2</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">서독안경원</td><td class="cell">1</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">부여중앙시장</td><td class="cell">1</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">부여시장</td><td class="cell">1</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">규암시장</td><td class="cell">2</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">외산시장</td><td class="cell">1</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">외산면사무소</td><td class="cell">1</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">백제역사문화관</td><td class="cell">2</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">정림사지</td><td class="cell">2</td></tr>
+</tbody></table></div>
+<h2>요금</h2>
+<div class="scrollwrap"><table>
+<thead><tr><th>지역</th><th>성인 현금</th><th>성인 카드</th><th>청소년 카드</th><th>어린이 카드</th><th>환승</th></tr></thead><tbody>
+<tr><td class="cell">nonsan</td><td class="cell">1600</td><td class="cell">1500</td><td class="cell">1180</td><td class="cell">700</td><td class="cell">시군 내 1회 60분 내 무료환승 · 광역(K-패스) 2회 60분</td></tr>
+<tr><td class="cell">buyeo</td><td class="cell">1500</td><td class="cell">1400</td><td class="cell">1100</td><td class="cell">650</td><td class="cell">시군 내 1회 40분 내 무료환승</td></tr>
+</tbody></table></div>
+<h2>안내</h2>
+<p class="desc">seosancity의 NS_CITY 같은 단일 cityCode 상수 대신, 내 위치 좌표가 논산시/부여군 중 어디인지로 cityCode를 골라 쓰면 된다(논산 34060 · 부여 34330). 두 지자체 모두 TAGO 도착정보·정류장 조회가 정상 응답한다.</p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/nonsan-buyeo/">🏠 논산·부여 생활정보</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/nonsan-buyeo/guide/bus/">🚌 버스노선표</a></li>
+</ul>
+<p class="fine">논산·부여 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
