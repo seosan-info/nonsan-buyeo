@@ -2715,8 +2715,12 @@ function busCount(sub){ return sub === 'inter' ? TERM_ROUTES.length : CITY_ROUTE
 function renderBus(){ if (state.sub === 'inter') renderInter(); else renderCity(); }
 
 /* 네이버지도 버스: 노선별 실시간 위치 */
-const naverBusUrl = (no, city) => 'https://map.naver.com/p/search/'
-  + encodeURIComponent((city || '논산') + ' ' + String(no).replace(/\s*\(.*$/, '') + ' 번 버스');
+const naverBusUrl = (no, city) => {
+  const q = encodeURIComponent((city || '논산') + ' ' + String(no).replace(/\s*\(.*$/, '') + '번 버스');
+  return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+    ? 'https://m.map.naver.com/bus/search?query=' + q
+    : 'https://map.naver.com/p/search/' + q;
+};
 
 function routeRow(r){
   const dir = r.dirs.map(d => {
