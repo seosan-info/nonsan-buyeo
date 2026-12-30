@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/nonsan-buyeo/sitemap.xml
+Sitemap: https://today-local.com/nonsan-buyeo/sitemap.xml
