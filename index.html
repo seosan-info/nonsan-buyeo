@@ -3663,7 +3663,7 @@ function __busTopAge(nid){
   return 0;
 }
 function __busTxt(url, ms){
-  ms = ms || 6000;
+  ms = ms || 10000;
   var _nid = __busNodeOf(url);
   var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
   var tm = ctrl ? setTimeout(function(){ try { ctrl.abort(); } catch(e){} }, ms) : null;
@@ -3885,7 +3885,7 @@ if (typeof nstopPaint === 'function' && !nstopPaint.__busW){
 if (typeof __busTxt === 'function' && !__busTxt.__busW37){
   var __busTxtRaw37 = __busTxt;
   __busTxt = function(url, ms){
-    ms = ms || 6000;
+    ms = ms || 10000;
     var u = String(url || '');
     var rt = (u.indexOf('action=fastest') >= 0 || u.indexOf('ArvlInfoInqireService') >= 0 || u.indexOf('BusLcInfoInqireService') >= 0 || /[?&]nodeId=/.test(u));
     return __busTxtRaw37(url, ms).catch(function(e){
@@ -4058,7 +4058,7 @@ function nsItems(path, params){
   const q = new URLSearchParams();
   for (const k in params) if (params[k] != null) q.set(k, params[k]);
   /* 응답 없는 1개 노선이 전체를 붙잡지 않게 4.5초에 끊는다 */
-  return __busTxt(NSTOP.api + path + '&' + q.toString() + '&_=' + Date.now(), 6000)
+  return __busTxt(NSTOP.api + path + '&' + q.toString() + '&_=' + Date.now(), 10000)
     .then(j => {
       const it = j && j.response && j.response.body && j.response.body.items;
       let v = (it && it.item !== undefined) ? it.item : it;
@@ -4734,7 +4734,7 @@ function nsFastNode(nodeId, extra){
       if (bad && Date.now() - bad < NSF_BAD_TTL) return Promise.reject(new Error('fastest skip'));
     } catch(e){}
   }
-  const one = () => __busTxt(nsfUrl(nodeId, city, extra), 6000);
+  const one = () => __busTxt(nsfUrl(nodeId, city, extra), 10000);
   const p = one().catch(e => {
     if (!/^HTTP 5/.test(String((e && e.message) || ''))) throw e;   /* v3.7: 5xx(504 포함) 0.4초 뒤 1회 재시도 */
     return new Promise(res => setTimeout(res, 400)).then(one);
@@ -5547,7 +5547,7 @@ const TAGO_PATH = 'https://seosan-bus.aitalk-private.workers.dev/?path=';
 function tago(path, params){
   const q = new URLSearchParams();
   Object.keys(params || {}).forEach(k => { if (params[k] != null) q.set(k, params[k]); });
-  return __busTxt(TAGO_PATH + path + '&' + q.toString() + '&_=' + Date.now(), 6000)
+  return __busTxt(TAGO_PATH + path + '&' + q.toString() + '&_=' + Date.now(), 10000)
     .then(j => {
       const it = j && j.response && j.response.body && j.response.body.items;
       let v = (it && it.item !== undefined) ? it.item : it;
